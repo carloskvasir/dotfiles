@@ -17,4 +17,4 @@ if [ -f ~/.aliases ]; then
 fi
 
 # Add mise
-eval "$(~/.local/bin/mise activate bash)"
+#eval "$(~/.local/bin/mise activate bash)"

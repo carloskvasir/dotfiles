@@ -739,3 +739,4 @@ zsh-help() {
     echo ""
     echo "📚 For full documentation: cat ~/.dotfiles/zsh/BEST_ZSH_COMMANDS.md"
 }
+export PATH="$HOME/.local/bin:$PATH"
