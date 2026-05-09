@@ -1,7 +1,7 @@
 [tools]
 # === Linguagens de Programação (essenciais) ===
 node = "22.16.0"            # Node.js para desenvolvimento web
-python = "3.12"             # Python para scripts e desenvolvimento
+python = "3.12.13"
 # rust = "1.89.0"           # Desabilitado temporariamente - compile pesado
 # go = "1.25.0"             # Desabilitado temporariamente
 # ruby = "3.4.5"            # Desabilitado temporariamente
@@ -24,6 +24,7 @@ fzf = "latest"              # Fuzzy finder
 
 # === Git e Versionamento ===
 lazygit = "latest"          # Git TUI
+ruby = "4.0.3"
 # git-delta = "latest"        # Git diff viewer
 # pre-commit = "latest"       # Git hooks
 

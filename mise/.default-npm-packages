@@ -2,13 +2,14 @@
 # Já instalados
 neovim                  # Neovim Node.js support
 tree-sitter-cli         # Parser generator tool
-expo-cli                # React Native development
+#expo-cli                # React Native development
 
 # Ferramentas de desenvolvimento
 typescript              # TypeScript compiler
 ts-node                 # Execute TypeScript directly
 nodemon                 # Auto-restart durante desenvolvimento
 npm-check-updates       # Atualizar dependências (ncu)
+opencode-ai		# Ide for IA
 
 # Linters e formatadores
 #eslint                  # JavaScript/TypeScript linter
@@ -26,7 +27,7 @@ npm-check-updates       # Atualizar dependências (ncu)
 #live-server             # Development server com live reload
 
 # Package managers
-#pnpm                    # Package manager rápido
+pnpm                    # Package manager rápido
 
 # Framework CLIs
 #create-react-app        # React project creator

@@ -4,6 +4,7 @@
 
 # aider.chat
 alias a='aider --env-file ~/.aider.env --copy-paste --vim'
+alias fetch='fastfetch -c ~/.config/fastfetch/haunter.jsonc'
 
 # Use just nvim
 alias vim='nvim'
@@ -151,3 +152,6 @@ docker-clean() {
 
 # Aliases do trabalho
 [ -f ~/.aliases-work ] && source ~/.aliases-work
+
+# Aliases do  t480
+[ -f ~/.aliases-desktop ] && source ~/.aliases-desktop
